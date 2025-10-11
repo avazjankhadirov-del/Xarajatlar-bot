@@ -1,0 +1,14 @@
+version: "3.8"
+services:
+  bot:
+    build: .
+    restart: unless-stopped
+    environment:
+      - TG_BOT_TOKEN=${TG_BOT_TOKEN}
+      - VOSK_MODEL_PATH=/app/model
+      - DATABASE_URL=sqlite:///data/expenses.db
+    volumes:
+      - ./model:/app/model
+      - ./data:/app/data
+    ports:
+      - "8000:8000"

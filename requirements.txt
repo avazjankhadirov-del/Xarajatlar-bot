@@ -1,0 +1,12 @@
+aiogram==3.3.0
+vosk==0.3.52
+pydub==0.25.1
+numpy==1.26.0
+pandas==2.2.0
+openpyxl==3.1.2
+matplotlib==3.8.0
+reportlab==4.1.0
+python-dotenv==1.0.0
+SQLAlchemy==2.0.15
+apscheduler==3.10.1
+ffmpeg-python==0.3.0
